@@ -8,7 +8,7 @@ Fundador de [OrbitaClick](https://orbitaclick.com/), agencia de marketing digita
 - **Medición y automatización:** GA4, Tag Manager, Make y Claude
 
 ## 🎮 Lo que creo en mis ratos libres
-- **[BRUSHFRONT](https://brushfrontgame.com/):** pinta las calles y salva el barrio de la marea de tinta. En desarrollo.
+- **[BRUSHFRONT](https://brushfrontgame.com/):** pinta las calles y salva el barrio de la marea de tinta. En desarrollo, con demo gratis en la web.
 - **[BROCHAZO](https://theneospain.itch.io/brochazo):** plataformas gratuito que se juega en el navegador. En desarrollo.
 
 ## 📰 En los medios
